@@ -12,7 +12,10 @@ import com.bank.service.BankService;
 
 @RestController
 @RequestMapping("/api/accounts")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://online-banking-frontend-kappa.vercel.app"
+})
 public class BankController {
 
     private final BankService bankService;
